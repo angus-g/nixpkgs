@@ -28,7 +28,8 @@ buildPythonPackage rec {
     owner = "inducer";
     repo = "islpy";
     tag = "v${version}";
-    hash = "sha256-E3DRj1WpMr79BVFUeJftp1JZafP2+Zn6yyf9ClfdWqI=";
+    hash = "sha256-ZpigrJZic8Zcs6nyMQE6UmFUv254/YKoTxgrO28pFDM=";
+    fetchSubmodules = true;
   };
 
   build-system = [
